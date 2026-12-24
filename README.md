@@ -2,14 +2,14 @@
 
 <div align="center">
 
-# 🎮 PS4-DHW — PlayStation 4 Documentation & Homebrew
+# 🎮 PS4-DHW — PlayStation 4 Homebrew Development Agent
 
-**Skill modular, reutilizável e de código aberto (OpenCode)**  
-Base de conhecimento **buscável e verificável** para o ecossistema PS4 homebrew.
+**Agente especializado em desenvolvimento homebrew para PlayStation 4**  
+Auxilia ativamente na **criação, desenvolvimento, compilação, análise e depuração** de homebrews, payloads, temas, PKGs e integrações com GoldHEN.
 
-[![Versão](https://img.shields.io/badge/version-2.0.0-blue.svg?style=for-the-badge)](https://github.com/Goulartwq/PS4-DHW/releases)
+[![Versão](https://img.shields.io/badge/version-3.0.0-blue.svg?style=for-the-badge)](https://github.com/Goulartwq/PS4-DHW/releases)
+[![Fase](https://img.shields.io/badge/fase-FASE%203-brightgreen.svg?style=for-the-badge)](https://github.com/Goulartwq/PS4-DHW)
 [![Licença](https://img.shields.io/badge/license-MIT-green.svg?style=for-the-badge)](LICENSE)
-[![Status](https://img.shields.io/badge/status-FASE%202-brightgreen.svg?style=for-the-badge)](https://github.com/Goulartwq/PS4-DHW)
 [![Console](https://img.shields.io/badge/console-PS4%20Slim-black.svg?style=for-the-badge)](https://github.com/Goulartwq/PS4-DHW)
 [![Firmware](https://img.shields.io/badge/firmware-14.00-purple.svg?style=for-the-badge)](https://github.com/Goulartwq/PS4-DHW)
 [![Toolchain](https://img.shields.io/badge/toolchain-OpenOrbis-orange.svg?style=for-the-badge)](https://github.com/Goulartwq/PS4-DHW)
@@ -20,9 +20,7 @@ Base de conhecimento **buscável e verificável** para o ecossistema PS4 homebre
 
 ## 📖 Sobre
 
-A **PS4-DHW** é uma infraestrutura de conhecimento organizada como um **roteador inteligente**. Ela não contém toda a documentação dentro de si mesma — em vez disso, aponta para os módulos operacionais certos de acordo com o que você quer fazer.
-
-É **offline, leve e não destrutiva**: lê arquivos estáticos do seu workspace local e nunca executa binários ou scripts desconhecidos.
+A **PS4-DHW** é um **agente de desenvolvimento homebrew PS4**, não apenas uma base de documentação estática. Ela organiza, cataloga e cross-referencia todo o acervo de homebrew, bibliotecas, SDKs, formatos de arquivo, payloads, firmware, ferramentas e documentação do workspace — e, mais importante, **aplica esse conhecimento na prática** para ajudar você a criar e entregar homebrews funcionais.
 
 ### 🎯 Alvo do projeto
 
@@ -34,25 +32,32 @@ A **PS4-DHW** é uma infraestrutura de conhecimento organizada como um **roteado
 | **Host** | Linux x86_64 (CachyOS) |
 | **Toolchain** | OpenOrbis PS4 Toolchain (`clang`/`lld` → `x86_64-pc-freebsd12-elf`) |
 | **Licença** | MIT |
-| **Local da skill** | `PS4-DHW/` (nada fora dela é modificado) |
+| **Local do agente** | `PS4-DHW/` (nada fora dela é modificado) |
+
+### 🛠️ O que o agente ajuda a fazer
+
+| Especialidade | O que o agente faz |
+|---------------|-------------------|
+| **Desenvolvimento de homebrew** | Criação do zero: planejamento de Title ID, estrutura, código, build, metadados, empacotamento |
+| **Criação de aplicações** | Ciclo de vida: inicialização, renderização, input, áudio, encerramento |
+| **Desenvolvimento de payloads** | ELF, ponte USB → controle virtual, integração com GoldHEN |
+| **Texturas, shaders e UI/graphics** | Scene2D, framebuffer, fontes, PNG, recursos visuais |
+| **Criação e validação de PKG** | Metadados PARAM.SFO, ícone, assinatura create-fself, PkgTool.Core, integridade |
+| **Compilação** | Ambiente OpenOrbis, clang/lld, ld.lld, geração de eboot.bin SELF/ELF |
+| **Orbis Tool** | Toolchain OpenOrbis, create-fself, PkgTool.Core |
+| **Integração com GoldHEN** | SDK Plugins, Detour, Patcher, Syscall, GoldHEN.h, plugins PRX, syscalls Orbis OS |
+| **Engenharia reversa (RE)** | Análise estática de aplicações, pacotes PKG, bibliotecas PRX/SPRX, SDKs |
+| **Análise de bibliotecas e pacotes** | PRX/SPRX, símbolos/NIDs, compatibilidade, extração, validação |
+| **Depuração (debugging)** | Identificação de problemas, análise de binários, scripts Python, relatórios de dissecção |
+| **Pesquisa aplicada** | Documentação oficial, headers orbis/*.h, ps4libdoc, frameworks, compatibilidade de firmware |
 
 ---
 
-## 🗺️ Como usar este repositório (roteador inteligente)
+## 🗺️ Como usar este agente
 
-O `SKILL.md` funciona em **7 passos**. Siga esta ordem para qualquer consulta:
+O agente opera em **modos de atuação**, um para cada objetivo. Escolha o modo no `SKILL.md`:
 
-1. **Identificar o objetivo** — o que você quer fazer?
-2. **Verificar requisitos** — console, firmware, toolchain, variáveis de ambiente.
-3. **Planejar com workflows** — use os documentos de `workflows/`.
-4. **Executar** — apenas leitura e criação de documentação.
-5. **Validar contra evidências** — cite caminhos reais e números de linha.
-6. **Atualizar o CHANGELOG** — registre toda nova descoberta.
-7. **Concluir** — confirme com evidências.
-
-### Tabela de objetivos → módulos
-
-| O que você quer fazer | Módulo relevante |
+| O que você quer fazer | Modo / Documento |
 |-----------------------|------------------|
 | Criar um homebrew do zero | `workflows/create-homebrew.md` |
 | Criar e validar um PKG | `workflows/create-package.md` |
@@ -61,11 +66,15 @@ O `SKILL.md` funciona em **7 passos**. Siga esta ordem para qualquer consulta:
 | Analisar um pacote existente | `workflows/analyze-package.md` |
 | Integrar com GoldHEN | `workflows/integrate-goldhen.md` |
 | Validar um build | `workflows/validate-build.md` |
-| Consultar arquitetura do sistema | `knowledge/PS4_ARCHITECTURE.md` |
-| Consultar glossário técnico | `knowledge/TECHNICAL_GLOSSARY.md` |
-| Resolver erro de compilação | `troubleshooting/compilation-errors.md` |
-| Resolver erro de empacotamento | `troubleshooting/package-errors.md` |
-| Estrutura de projeto | `development/project-structure.md` |
+
+Passos gerais:
+1. **Identificar o objetivo** — o que você quer fazer?
+2. **Verificar requisitos** — console, firmware, toolchain, variáveis de ambiente.
+3. **Planejar com o documento de atuação** — siga os passos numerados.
+4. **Executar** — criar código, build, PKG (apenas leitura e criação).
+5. **Validar contra evidências** — cite caminhos reais e números de linha.
+6. **Atualizar o CHANGELOG** — registre toda nova descoberta.
+7. **Concluir** — confirme com evidências.
 
 ---
 
@@ -73,38 +82,24 @@ O `SKILL.md` funciona em **7 passos**. Siga esta ordem para qualquer consulta:
 
 ```
 PS4-DHW/
-├── SKILL.md                    # Roteador inteligente (ponto de entrada)
+├── SKILL.md                    # Agente de desenvolvimento homebrew (ponto de entrada)
 ├── CHANGELOG.md                # Registro de atualizações contínuas
 ├── README.md                   # Este arquivo
 ├── LICENSE                     # Licença MIT
 ├── master-index.md             # Índice mestre navegável
 ├── knowledge/                  # Base de conhecimento
-│   ├── INDEX.md
-│   ├── PS4_ARCHITECTURE.md
-│   ├── SYSTEM_INTERNALS.md
-│   ├── APPLICATION_ANALYSIS.md
-│   ├── PACKAGE_ANALYSIS.md
-│   ├── RENDERING_SYSTEMS.md
-│   ├── DEVELOPMENT_METHODS.md
-│   ├── TECHNICAL_GLOSSARY.md
-│   ├── firmware/fw1400.md
-│   ├── formats/                # param-sfo, pkg, self-elf, sprx, xavatar
-│   ├── homebrew/               # apollo-save-tool, onefamily, ps4-cheats-manager, ps4tempmonitor
-│   ├── libs/                   # goldhen-sdk, libftps4, ps4libdoc
-│   ├── payloads/               # anycontroller
-│   └── tools/                  # openorbis, pkgtool-core
 ├── development/                # Guias de desenvolvimento
 ├── packages/                   # Documentos de pacotes PKG
 ├── compilation/                # Documentos de compilação
 ├── tools/                      # Documentos de ferramentas
 ├── research/                   # Pesquisa e documentação de referência
-├── workflows/                  # 7 workflows operacionais
+├── workflows/                  # 7 workflows operacionais (modos de atuação)
 ├── troubleshooting/            # Guias de solução de problemas
 ├── references/                 # Links para documentos RE existentes
 ├── indexes/                    # Índices de busca e referência cruzada
 ├── templates/                  # Template padrão de documento (9 seções)
 ├── logs/                       # Logs de auditoria
-└── metadata/                   # Metadados da skill
+└── metadata/                   # Metadados do agente
 ```
 
 ---
@@ -118,14 +113,6 @@ PS4-DHW/
 - [ ] `OO_PS4_TOOLCHAIN` definido
 - [ ] `LD_LIBRARY_PATH` inclui `tools/libssl11/lib` (se usar PkgTool.Core)
 - [ ] Nenhum binário desconhecido será executado
-
-### Exemplo: criar e validar um PKG
-
-```bash
-cd "/home/matheus/Projetos/Ps4 Development/PS4-DHW"
-# Siga o workflow de criação de pacote
-cat workflows/create-package.md
-```
 
 ### Exemplo: compilar o app existente
 
@@ -147,14 +134,12 @@ Saída esperada: `apps/PS4TempMonitor/dist/eboot.bin` (e `.pkg` via PkgTool.Core
 4. **Sem conteúdo fictício:** não se inventa função, API, hash ou comportamento que não esteja em um artefato existente.
 5. **Um documento por entidade:** cada homebrew, lib, formato, payload, firmware ou tool ganha seu próprio arquivo.
 6. **Cada doc usa o template:** as 9 seções são obrigatórias.
-7. **SKILL.md é roteador, não repositório:** não contém toda a documentação; aponta para os módulos certos.
+7. **O agente assiste na criação:** não se limita a rotear; guia o usuário em cada etapa até o entregável.
 8. **Hipóteses não são auto-promovidas:** conhecimento confirmado exige evidência direta.
 
 ---
 
 ## 📊 Estados de confiabilidade
-
-Definidos em `metadata/reliability-states.md`:
 
 | Estado | Significado |
 |--------|-------------|
@@ -185,7 +170,7 @@ Todo documento novo deve seguir o template em `templates/document-template.md` c
 ## 🔗 Links úteis
 
 - **Repositório GitHub:** https://github.com/Goulartwq/PS4-DHW
-- **SKILL.md (roteador):** https://github.com/Goulartwq/PS4-DHW/blob/main/SKILL.md
+- **SKILL.md (agente):** https://github.com/Goulartwq/PS4-DHW/blob/main/SKILL.md
 - **CHANGELOG.md:** https://github.com/Goulartwq/PS4-DHW/blob/main/CHANGELOG.md
 - **Licença:** MIT — veja o arquivo `LICENSE`
 
@@ -193,7 +178,7 @@ Todo documento novo deve seguir o template em `templates/document-template.md` c
 
 ## 📅 Última atualização
 
-*2026-12-24 — Workspace não é um repositório git no momento. Inicialize com `git init` para versionar.*
+*2026-12-24 — Agente ativo para desenvolvimento homebrew PS4 — FW 14.00, GoldHEN, OpenOrbis, Linux x86_64.*
 
 ---
 
