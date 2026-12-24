@@ -1,70 +1,51 @@
-# PS4-DHW
+# PS4-DHW — PlayStation 4 Homebrew Development Agent
 
-<div align="center">
-
-# 🎮 PS4-DHW — PlayStation 4 Homebrew Development Agent
-
-**Agente especializado em desenvolvimento homebrew para PlayStation 4**  
-Auxilia ativamente na **criação, desenvolvimento, compilação, análise e depuração** de homebrews, payloads, temas, PKGs e integrações com GoldHEN.
+Agente especializado em desenvolvimento homebrew para PlayStation 4. Auxilia ativamente na **criação, desenvolvimento, compilação, análise e depuração** de homebrews, payloads, temas, PKGs e integrações com jailbreak (GoldHEN e outros).
 
 [![Versão](https://img.shields.io/badge/version-3.0.0-blue.svg?style=for-the-badge)](https://github.com/Goulartwq/PS4-DHW/releases)
 [![Fase](https://img.shields.io/badge/fase-FASE%203-brightgreen.svg?style=for-the-badge)](https://github.com/Goulartwq/PS4-DHW)
 [![Licença](https://img.shields.io/badge/license-MIT-green.svg?style=for-the-badge)](LICENSE)
-[![Console](https://img.shields.io/badge/console-PS4%20Slim-black.svg?style=for-the-badge)](https://github.com/Goulartwq/PS4-DHW)
-[![Firmware](https://img.shields.io/badge/firmware-14.00-purple.svg?style=for-the-badge)](https://github.com/Goulartwq/PS4-DHW)
+[![Console](https://img.shields.io/badge/console-PS4-black.svg?style=for-the-badge)](https://github.com/Goulartwq/PS4-DHW)
+[![Firmware](https://img.shields.io/badge/firmware-todas%20as%20vers%C3%B5es-purple.svg?style=for-the-badge)](https://github.com/Goulartwq/PS4-DHW)
 [![Toolchain](https://img.shields.io/badge/toolchain-OpenOrbis-orange.svg?style=for-the-badge)](https://github.com/Goulartwq/PS4-DHW)
-
-</div>
 
 ---
 
 ## 📖 Sobre
 
-A **PS4-DHW** é um **agente de desenvolvimento homebrew PS4**, não apenas uma base de documentação estática. Ela organiza, cataloga e cross-referencia todo o acervo de homebrew, bibliotecas, SDKs, formatos de arquivo, payloads, firmware, ferramentas e documentação do workspace — e, mais importante, **aplica esse conhecimento na prática** para ajudar você a criar e entregar homebrews funcionais.
+A **PS4-DHW** é um **agente de desenvolvimento homebrew PS4**, não apenas uma base de documentação estática. Ela organiza, cataloga e cross-referencia conhecimento sobre homebrew, bibliotecas, SDKs, formatos de arquivo, payloads, firmware, ferramentas e documentação — e aplica esse conhecimento na prática para ajudar você a criar e entregar homebrews funcionais.
 
-### 🎯 Alvo do projeto
-
-| Campo | Valor |
-|-------|-------|
-| **Console** | PlayStation 4 Slim |
-| **Firmware** | 14.00 |
-| **Desbloqueio** | GoldHEN |
-| **Host** | Linux x86_64 (CachyOS) |
-| **Toolchain** | OpenOrbis PS4 Toolchain (`clang`/`lld` → `x86_64-pc-freebsd12-elf`) |
-| **Licença** | MIT |
-| **Local do agente** | `PS4-DHW/` (nada fora dela é modificado) |
-
-### 🛠️ O que o agente ajuda a fazer
+### 🎯 O que o agente ajuda a fazer
 
 | Especialidade | O que o agente faz |
 |---------------|-------------------|
 | **Desenvolvimento de homebrew** | Criação do zero: planejamento de Title ID, estrutura, código, build, metadados, empacotamento |
 | **Criação de aplicações** | Ciclo de vida: inicialização, renderização, input, áudio, encerramento |
-| **Desenvolvimento de payloads** | ELF, ponte USB → controle virtual, integração com GoldHEN |
+| **Desenvolvimento de payloads** | ELF, ponte USB → controle virtual, integração com jailbreak |
 | **Texturas, shaders e UI/graphics** | Scene2D, framebuffer, fontes, PNG, recursos visuais |
-| **Criação e validação de PKG** | Metadados PARAM.SFO, ícone, assinatura create-fself, PkgTool.Core, integridade |
-| **Compilação** | Ambiente OpenOrbis, clang/lld, ld.lld, geração de eboot.bin SELF/ELF |
-| **Orbis Tool** | Toolchain OpenOrbis, create-fself, PkgTool.Core |
-| **Integração com GoldHEN** | SDK Plugins, Detour, Patcher, Syscall, GoldHEN.h, plugins PRX, syscalls Orbis OS |
+| **Criação e validação de PKG** | Metadados PARAM.SFO, ícone, assinatura, empacotamento, integridade |
+| **Compilação** | Toolchain OpenOrbis, clang/lld, ld.lld, geração de eboot.bin SELF/ELF |
+| **Orbis Tool** | Toolchain OpenOrbis, create-fself, ferramentas de empacotamento |
+| **Integração com jailbreak** | SDK de plugins, Detour, Patcher, Syscall, plugins, syscalls |
 | **Engenharia reversa (RE)** | Análise estática de aplicações, pacotes PKG, bibliotecas PRX/SPRX, SDKs |
 | **Análise de bibliotecas e pacotes** | PRX/SPRX, símbolos/NIDs, compatibilidade, extração, validação |
-| **Depuração (debugging)** | Identificação de problemas, análise de binários, scripts Python, relatórios de dissecção |
-| **Pesquisa aplicada** | Documentação oficial, headers orbis/*.h, ps4libdoc, frameworks, compatibilidade de firmware |
+| **Depuração (debugging)** | Identificação de problemas, análise de binários, scripts, relatórios |
+| **Pesquisa aplicada** | Documentação oficial, headers, símbolos/NIDs, frameworks, compatibilidade de firmware |
 
 ---
 
 ## 🗺️ Como usar este agente
 
-O agente opera em **modos de atuação**, um para cada objetivo. Escolha o modo no `SKILL.md`:
+O agente opera em **modos de atuação**, um para cada objetivo. Os documentos detalhados estão em `SKILL.md`:
 
-| O que você quer fazer | Modo / Documento |
-|-----------------------|------------------|
+| O que você quer fazer | Documento |
+|-----------------------|-----------|
 | Criar um homebrew do zero | `workflows/create-homebrew.md` |
 | Criar e validar um PKG | `workflows/create-package.md` |
 | Compilar um projeto | `workflows/compile-project.md` |
 | Depurar uma aplicação | `workflows/debug-application.md` |
 | Analisar um pacote existente | `workflows/analyze-package.md` |
-| Integrar com GoldHEN | `workflows/integrate-goldhen.md` |
+| Integrar com jailbreak/GoldHEN | `workflows/integrate-goldhen.md` |
 | Validar um build | `workflows/validate-build.md` |
 
 Passos gerais:
@@ -108,21 +89,20 @@ PS4-DHW/
 
 ### Pré-requisitos
 
-- [ ] Console: PS4 Slim, FW 14.00, GoldHEN ativo
-- [ ] Host: Linux x86_64, toolchain OpenOrbis configurada
-- [ ] `OO_PS4_TOOLCHAIN` definido
-- [ ] `LD_LIBRARY_PATH` inclui `tools/libssl11/lib` (se usar PkgTool.Core)
-- [ ] Nenhum binário desconhecido será executado
+- Console PS4 (qualquer versão de firmware com suporte a homebrew/jailbreak)
+- Host: Linux x86_64 com toolchain OpenOrbis PS4 Toolchain configurada
+- Variável de ambiente da toolchain definida (ex.: `OO_PS4_TOOLCHAIN`)
+- Nenhum binário desconhecido será executado
 
-### Exemplo: compilar o app existente
+### Exemplo genérico de compilação
 
 ```bash
-cd "apps/PS4TempMonitor"
-export OO_PS4_TOOLCHAIN="/home/matheus/Projetos/Ps4 Development/tools/openorbis"
+cd "seu-projeto-ps4"
+export OO_PS4_TOOLCHAIN="caminho/para/tools/openorbis"
 ./build.sh
 ```
 
-Saída esperada: `apps/PS4TempMonitor/dist/eboot.bin` (e `.pkg` via PkgTool.Core).
+Saída esperada: `dist/eboot.bin` (e `.pkg` via ferramenta de empacotamento).
 
 ---
 
@@ -158,7 +138,7 @@ Todo documento novo deve seguir o template em `templates/document-template.md` c
 1. **Identificação** — nome, tipo, título ID, content ID, caminho, fonte, licença, data, auditor por.
 2. **Descrição** — o que é, para que serve.
 3. **Funcionamento documentado** — como funciona, fluxo, APIs/syscalls, estruturas de memória.
-4. **Requisitos** — firmware, GoldHEN, dependências, permissões.
+4. **Requisitos** — firmware, jailbreak, dependências, permissões.
 5. **Compatibilidade** — firmware suportado, console testado, limitações, incompatibilidades.
 6. **Referências** — caminhos no workspace que servem de fonte.
 7. **Confiabilidade** — estado (CONFIRMADO/PARC/NÃO_VERIF/HIPÓ/DESCON) + justificativa.
@@ -178,7 +158,7 @@ Todo documento novo deve seguir o template em `templates/document-template.md` c
 
 ## 📅 Última atualização
 
-*2026-12-24 — Agente ativo para desenvolvimento homebrew PS4 — FW 14.00, GoldHEN, OpenOrbis, Linux x86_64.*
+*Agente ativo para desenvolvimento homebrew PS4 — qualquer firmware, OpenOrbis, Linux x86_64.*
 
 ---
 
