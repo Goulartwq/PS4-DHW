@@ -11,9 +11,9 @@
 | Criado em | 2026-12-24 |
 | Atualizado em | 2026-12-24 |
 | Autor | OpenCode Superpowers Agent |
-| Workspace | `/home/matheus/Projetos/Ps4 Development` |
+| Workspace | Diretório do projeto (contém `PS4-DHW/`) |
 | Local da skill | `PS4-DHW/` |
-| Git repo | Sim (repositório local em `PS4-DHW/`, remote `git@github.com:Goulartwq/PS4-DHW.git`) |
+| Git repo | Sim (repositório local em `PS4-DHW/`) |
 
 ## Especialidades do agente
 
@@ -35,7 +35,7 @@
 - **Inclui:** homebrew, libs/SDKs, formatos de arquivo, payloads, firmware, ferramentas, documentação existente no workspace; modos de atuação operacionais; workflows passo a passo; estados de confiabilidade; índices de referência cruzada.
 - **Não inclui:** execução de binários desconhecidos, bancos de dados externos, serviços em nuvem, dedup automática, conteúdo fictício, modificação de arquivos originais em `apps/`, `references/`, `research/` ou `tools/`.
 - **Alvo do console:** PS4 Slim, firmware 14.00, desbloqueio GoldHEN.
-- **Host:** Linux x86_64 (CachyOS), toolchain OpenOrbis PS4 Toolchain (`clang`/`lld` → `x86_64-pc-freebsd12-elf`).
+- **Host:** Linux x86_64, toolchain OpenOrbis PS4 Toolchain (`clang`/`lld` → `x86_64-pc-freebsd12-elf`).
 
 ## Requisitos do agente
 
