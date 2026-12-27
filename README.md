@@ -1,13 +1,13 @@
 # PS4-DHW — PlayStation 4 Homebrew Development Agent
 
-Agente especializado em desenvolvimento homebrew para PlayStation 4. Auxilia ativamente na **criação, desenvolvimento, compilação, análise e depuração** de homebrews, payloads, temas, PKGs e integrações com jailbreak (GoldHEN e outros).
+Agente especializado em desenvolvimento homebrew para PlayStation 4. Ajuda você a criar, compilar, analisar e depurar homebrews, payloads, temas, PKGs e integrações com jailbreak (GoldHEN e outros).
 
-[![Versão](https://img.shields.io/badge/version-3.0.0-blue.svg?style=for-the-badge)](https://github.com/Goulartwq/PS4-DHW/releases)
+[![Versão](https://img.shields.io/badge/version-0.5%20beta-yellow.svg?style=for-the-badge)](https://github.com/Goulartwq/PS4-DHW/releases)
 [![Fase](https://img.shields.io/badge/fase-FASE%203-brightgreen.svg?style=for-the-badge)](https://github.com/Goulartwq/PS4-DHW)
 [![Licença](https://img.shields.io/badge/license-MIT-green.svg?style=for-the-badge)](LICENSE)
 [![Console](https://img.shields.io/badge/console-PS4-black.svg?style=for-the-badge)](https://github.com/Goulartwq/PS4-DHW)
 [![Firmware](https://img.shields.io/badge/firmware-todas%20as%20vers%C3%B5es-purple.svg?style=for-the-badge)](https://github.com/Goulartwq/PS4-DHW)
-[![Toolchain](https://img.shields.io/badge/toolchain-OpenOrbis-orange.svg?style=for-the-badge)](https://github.com/Goulartwq/PS4-DHW)
+[![Toolchain](https://img.shields.io/badge/toolchain-OpenOrbis-orange.svg?style=for-the-badge)](https://github.com/OpenOrbis/OpenOrbis-PS4-Toolchain)
 
 ---
 
@@ -15,7 +15,11 @@ Agente especializado em desenvolvimento homebrew para PlayStation 4. Auxilia ati
 
 A **PS4-DHW** é um **agente de desenvolvimento homebrew PS4**, não apenas uma base de documentação estática. Ela organiza, cataloga e cross-referencia conhecimento sobre homebrew, bibliotecas, SDKs, formatos de arquivo, payloads, firmware, ferramentas e documentação — e aplica esse conhecimento na prática para ajudar você a criar e entregar homebrews funcionais.
 
-### 🎯 O que o agente ajuda a fazer
+Homebrew são aplicações criadas por desenvolvedores independentes para rodar em consoles, fora do ecossistema oficial da Sony.
+
+---
+
+## 🎯 O que o agente ajuda a fazer
 
 | Especialidade | O que o agente faz |
 |---------------|-------------------|
@@ -34,6 +38,17 @@ A **PS4-DHW** é um **agente de desenvolvimento homebrew PS4**, não apenas uma 
 
 ---
 
+## 🏆 Créditos e ferramentas usadas
+
+Este projeto usa a **OpenOrbis PS4 Toolchain** para compilação de homebrews PS4:
+
+- **OpenOrbis PS4 Toolchain** — https://github.com/OpenOrbis/OpenOrbis-PS4-Toolchain
+  - Compilador (clang), linkador (lld), create-fself, create-gp4 e outras ferramentas essenciais para gerar executáveis PS4.
+
+Crédito aos desenvolvedores do OpenOrbis por disponibilizar essa toolchain para a comunidade de homebrew PS4.
+
+---
+
 ## 🗺️ Como usar este agente
 
 O agente opera em **modos de atuação**, um para cada objetivo. Os documentos detalhados estão em `SKILL.md`:
@@ -49,6 +64,7 @@ O agente opera em **modos de atuação**, um para cada objetivo. Os documentos d
 | Validar um build | `workflows/validate-build.md` |
 
 Passos gerais:
+
 1. **Identificar o objetivo** — o que você quer fazer?
 2. **Verificar requisitos** — console, firmware, toolchain, variáveis de ambiente.
 3. **Planejar com o documento de atuação** — siga os passos numerados.
@@ -68,7 +84,7 @@ PS4-DHW/
 ├── README.md                   # Este arquivo
 ├── LICENSE                     # Licença MIT
 ├── master-index.md             # Índice mestre navegável
-├── knowledge/                  # Base de conhecimento
+├── knowledge/                  # Base de conhecimento (homebrew, formatos, GoldHEN, libs, payloads…)
 ├── development/                # Guias de desenvolvimento
 ├── packages/                   # Documentos de pacotes PKG
 ├── compilation/                # Documentos de compilação
@@ -76,7 +92,7 @@ PS4-DHW/
 ├── research/                   # Pesquisa e documentação de referência
 ├── workflows/                  # 7 workflows operacionais (modos de atuação)
 ├── troubleshooting/            # Guias de solução de problemas
-├── references/             # Links para documentos RE existentes
+├── references/                 # Links para documentos RE existentes
 ├── indexes/                    # Índices de busca e referência cruzada
 ├── templates/                  # Template padrão de documento (9 seções)
 ├── logs/                       # Logs de auditoria
@@ -116,6 +132,7 @@ Saída esperada: `dist/eboot.bin` (e `.pkg` via ferramenta de empacotamento).
 6. **Cada doc usa o template:** as 9 seções são obrigatórias.
 7. **O agente assiste na criação:** não se limita a rotear; guia o usuário em cada etapa até o entregável.
 8. **Hipóteses não são auto-promovidas:** conhecimento confirmado exige evidência direta.
+9. **Sem dados pessoais:** não incluir caminhos absolutos de usuário, nomes de projetos privados ou informações que identifiquem o autor.
 
 ---
 
@@ -152,13 +169,14 @@ Todo documento novo deve seguir o template em `templates/document-template.md` c
 - **Repositório GitHub:** https://github.com/Goulartwq/PS4-DHW
 - **SKILL.md (agente):** https://github.com/Goulartwq/PS4-DHW/blob/main/SKILL.md
 - **CHANGELOG.md:** https://github.com/Goulartwq/PS4-DHW/blob/main/CHANGELOG.md
+- **OpenOrbis PS4 Toolchain:** https://github.com/OpenOrbis/OpenOrbis-PS4-Toolchain
 - **Licença:** MIT — veja o arquivo `LICENSE`
 
 ---
 
 ## 📅 Última atualização
 
-*Agente ativo para desenvolvimento homebrew PS4 — qualquer firmware, OpenOrbis, Linux x86_64.*
+*Versão 0.5 beta — agente ativo para desenvolvimento homebrew PS4 — qualquer firmware, OpenOrbis, Linux x86_64.*
 
 ---
 
