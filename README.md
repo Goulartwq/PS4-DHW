@@ -4,9 +4,10 @@ Agente especializado em desenvolvimento homebrew para PlayStation 4. Ajuda você
 
 <div align="left">
   <a href="https://github.com/Goulartwq/PS4-DHW/releases"><img src="https://img.shields.io/badge/version-0.5%20beta-yellow.svg?style=for-the-badge" alt="Versão"></a>
+  <a href="https://github.com/Goulartwq/PS4-DHW/releases"><img src="https://img.shields.io/badge/fase-beta-green.svg?style=for-the-badge" alt="Fase"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-green.svg?style=for-the-badge" alt="Licença"></a>
-  <a href="https://github.com/Goulartwq/PS4-DHW"><img src="https://img.shields.io/badge/console-PS4-black.svg?style=for-the-badge" alt="Console"></a>
-  <a href="https://github.com/OpenOrbis/OpenOrbis-PS4-Toolchain"><img src="https://img.shields.io/badge/toolchain-OpenOrbis-orange.svg?style=for-the-badge" alt="Toolchain"></a>
+  <a href="https://github.com/Goulartwq/PS4-DHW"><img src="https://img.shields.io/badge/console-PS4-blue.svg?style=for-the-badge" alt="Console"></a>
+  <a href="https://github.com/OpenOrbis/OpenOrbis-PS4-Toolchain"><img src="https://img.shields.io/badge/toolchain-OpenOrbis-darkblue.svg?style=for-the-badge" alt="Toolchain"></a>
 </div>
 
 ---
