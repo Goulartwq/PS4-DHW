@@ -107,7 +107,7 @@ PS4-DHW/
 ### Pré-requisitos
 
 - Console PS4 (qualquer versão de firmware com suporte a homebrew/jailbreak)
-- Host: Linux x86_64 com toolchain OpenOrbis PS4 Toolchain configurada
+- Host: Desktop de qualquer sistema ou distribuição com toolchain OpenOrbis PS4 Toolchain configurada
 - Variável de ambiente da toolchain definida (ex.: `OO_PS4_TOOLCHAIN`)
 - Nenhum binário desconhecido será executado
 
@@ -175,9 +175,16 @@ Todo documento novo deve seguir o template em `templates/document-template.md` c
 
 ---
 
+## 🌐 Idioma / Language
+
+- [Português do Brasil](README.md)
+- [English](README.en.md)
+
+---
+
 ## 📅 Última atualização
 
-*Versão 0.5 beta — agente ativo para desenvolvimento homebrew PS4 — qualquer firmware, OpenOrbis, Linux x86_64.*
+*Versão 0.5 beta — agente ativo para desenvolvimento homebrew PS4 — qualquer firmware, OpenOrbis, qualquer desktop.*
 
 ---
 
