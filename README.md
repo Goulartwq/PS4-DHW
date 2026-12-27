@@ -2,14 +2,12 @@
 
 Agente especializado em desenvolvimento homebrew para PlayStation 4. Ajuda você a criar, compilar, analisar e depurar homebrews, payloads, temas, PKGs e integrações com jailbreak (GoldHEN e outros).
 
-[![Versão](https://img.shields.io/badge/version-0.5%20beta-yellow.svg?style=for-the-badge)](https://github.com/Goulartwq/PS4-DHW/releases)
-[![Fase](https://img.shields.io/badge/fase-FASE%203-brightgreen.svg?style=for-the-badge)](https://github.com/Goulartwq/PS4-DHW)
-
-[![Licença](https://img.shields.io/badge/license-MIT-green.svg?style=for-the-badge)](LICENSE)
-[![Console](https://img.shields.io/badge/console-PS4-black.svg?style=for-the-badge)](https://github.com/Goulartwq/PS4-DHW) 
-
-[![Firmware](https://img.shields.io/badge/firmware-todas%20as%20vers%C3%B5es-purple.svg?style=for-the-badge)](https://github.com/Goulartwq/PS4-DHW)
-[![Toolchain](https://img.shields.io/badge/toolchain-OpenOrbis-orange.svg?style=for-the-badge)](https://github.com/OpenOrbis/OpenOrbis-PS4-Toolchain)
+<div align="left">
+  <a href="https://github.com/Goulartwq/PS4-DHW/releases"><img src="https://img.shields.io/badge/version-0.5%20beta-yellow.svg?style=for-the-badge" alt="Versão"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-green.svg?style=for-the-badge" alt="Licença"></a>
+  <a href="https://github.com/Goulartwq/PS4-DHW"><img src="https://img.shields.io/badge/console-PS4-black.svg?style=for-the-badge" alt="Console"></a>
+  <a href="https://github.com/OpenOrbis/OpenOrbis-PS4-Toolchain"><img src="https://img.shields.io/badge/toolchain-OpenOrbis-orange.svg?style=for-the-badge" alt="Toolchain"></a>
+</div>
 
 ---
 
