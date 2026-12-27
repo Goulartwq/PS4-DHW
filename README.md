@@ -76,7 +76,7 @@ PS4-DHW/
 ├── research/                   # Pesquisa e documentação de referência
 ├── workflows/                  # 7 workflows operacionais (modos de atuação)
 ├── troubleshooting/            # Guias de solução de problemas
-├── references/                 # Links para documentos RE existentes
+├── references/             # Links para documentos RE existentes
 ├── indexes/                    # Índices de busca e referência cruzada
 ├── templates/                  # Template padrão de documento (9 seções)
 ├── logs/                       # Logs de auditoria

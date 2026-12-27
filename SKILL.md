@@ -114,7 +114,7 @@ PS4-DHW/
 ├── research/                   # Pesquisa e documentação de referência
 ├── workflows/                  # Workflows operacionais passo a passo (modos de atuação)
 ├── troubleshooting/            # Guias de solução de problemas
-├── references/                 # Links para documentos RE existentes (sem cópia)
+├── references/             # Links para documentos RE existentes (sem cópia)
 ├── indexes/                    # Índices de busca e referência cruzada
 ├── templates/                  # Templates padronizados
 ├── logs/                       # Logs de auditoria

@@ -1,6 +1,6 @@
 # Catálogo de Arquivos — PS4-DHW
 
-Catálogo de arquivos-chave do acervo do workspace. Os caminhos são relativos à raiz do workspace (`/home/matheus/Projetos/Ps4 Development`). **Nenhum arquivo foi modificado, movido ou apagado** durante este catálogo.
+Catálogo de arquivos-chave do acervo do workspace. Os caminhos são relativos à raiz do workspace do projeto. **Nenhum arquivo foi modificado, movido ou apagado** durante este catálogo.
 
 > SHA-256: hashes não foram calculados automaticamente nesta versão inicial (evitar execução de comandos pesados sobre árvores grandes). Preencher à medida que os documentos de `knowledge/` forem sendo escritos, conforme disponibilidade.
 

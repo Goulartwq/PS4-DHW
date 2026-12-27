@@ -50,8 +50,8 @@ source code → clang/clang++ → ld.lld → eboot.bin (SELF/ELF)
 Conforme `AGENTS.md` e `apps/PS4TempMonitor/build.sh`:
 
 ```bash
-export OO_PS4_TOOLCHAIN="/home/matheus/Projetos/Ps4 Development/tools/openorbis"
-export LD_LIBRARY_PATH="$LD_LIBRARY_PATH:/home/matheus/Projetos/Ps4 Development/tools/libssl11/lib"
+export OO_PS4_TOOLCHAIN="<CAMINHO_DA_TOOLCHAIN>/openorbis"
+export LD_LIBRARY_PATH="$LD_LIBRARY_PATH:<CAMINHO_DA_TOOLCHAIN>/libssl11/lib"
 ```
 
 ### 3.4 Build do PS4TempMonitor (referência)

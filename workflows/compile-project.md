@@ -34,8 +34,8 @@ Workflow passo a passo para compilar um projeto homebrew PS4: configuração de 
 
 | Ação | Comando | Referência |
 |------|---------|------------|
-| Definir OO_PS4_TOOLCHAIN | `export OO_PS4_TOOLCHAIN="/home/matheus/Projetos/Ps4 Development/tools/openorbis"` | `tools/development-environment.md` |
-| Definir LD_LIBRARY_PATH | `export LD_LIBRARY_PATH="$LD_LIBRARY_PATH:/home/matheus/Projetos/Ps4 Development/tools/libssl11/lib"` | `tools/development-environment.md` |
+| Definir OO_PS4_TOOLCHAIN | `export OO_PS4_TOOLCHAIN="<CAMINHO_DA_TOOLCHAIN>/openorbis"` | `tools/development-environment.md` |
+| Definir LD_LIBRARY_PATH | `export LD_LIBRARY_PATH="$LD_LIBRARY_PATH:<CAMINHO_DA_TOOLCHAIN>/libssl11/lib"` | `tools/development-environment.md` |
 
 ### Passo 2: Compilar o código-fonte
 

@@ -79,5 +79,36 @@ Cada tarefa: criar documento(s) → verificar existência + conformidade templat
 | 61 | Passo opcional 3: Catalogar NIDs de syscalls | completa | 3 NIDs catalogados em TECHNICAL_GLOSSARY.md seção 3.2 + segmentos PT_SCE_* na seção 3.3 |
 | 62 | Passo opcional 4: Validar workflows end-to-end | completa | 7 workflows validados: todos os 37 caminhos referenciados existem no workspace; referências corrigidas; pendências de "validar end-to-end" removidas |
 | 63 | Conclusão final da FASE 2 (todos os passos opcionais) | completa | Todos os 4 passos opcionais executados; 63 tarefas no ledger |
+| 64 | Agente 10 — jailbreak/afterglow-exploit.md | completa | arquivo criado, 9 seções template, estado ALTA |
+| 65 | Agente 10 — jailbreak/ps4jb-chain.md | completa | arquivo criado, 9 seções template, estado ALTA |
+| 66 | Agente 10 — jailbreak/ps4jb-darkmoddervc.md | completa | arquivo criado, 9 seções template, estado PARCIAL |
+| 67 | Agente 10 — jailbreak/exploit-chain-architecture.md | completa | arquivo criado, 9 seções template, estado ALTA |
+| 68 | Agente 10 — jailbreak/firmware-compat-table.md | completa | arquivo criado, 9 seções template, estado ALTA → MÉDIA |
+| 69 | Agente 10 — jailbreak/historical-exploits.md | completa | arquivo criado, 9 seções template, estado ALTA → MÉDIA |
+| 70 | Agente 10 — jailbreak/tools-and-hosts.md | completa | arquivo criado, 9 seções template, estado MÉDIA-ALTA |
+| 71 | Agente 10 — goldhen/releases-catalog.md | completa | arquivo criado, 9 seções template, estado ALTA |
+| 72 | Agente 10 — goldhen/functionalities.md | completa | arquivo criado, 9 seções template, estado ALTA |
+| 73 | Agente 10 — goldhen/plugins-detailed.md | completa | arquivo criado, 9 seções template, estado ALTA |
+| 74 | Agente 10 — goldhen/sdk-headers-detailed.md | completa | arquivo criado, 9 seções template, estado CONFIRMADO |
+| 75 | Agente 10 — goldhen/firmware-compat-table.md | completa | arquivo criado, 9 seções template, estado ALTA |
+| 76 | Agente 10 — goldhen/architecture-layers.md | completa | arquivo criado, 9 seções template, estado ALTA |
+| 77 | Agente 10 — pkg/pkg-header-detailed.md | completa | arquivo criado, 9 seções template, estado ALTA |
+| 78 | Agente 10 — pkg/pkg-entry-table.md | completa | arquivo criado, 9 seções template, estado ALTA |
+| 79 | Agente 10 — pkg/pfs-structure.md | completa | arquivo criado, 9 seções template, estado ALTA |
+| 80 | Agente 10 — pkg/param-sfo-detailed.md | completa | arquivo criado, 9 seções template, estado ALTA |
+| 81 | Agente 10 — pkg/pkg-validators.md | completa | arquivo criado, 9 seções template, estado ALTA |
+| 82 | Agente 10 — filetransfer/bgft-api.md | completa | arquivo criado, 9 seções template, estado ALTA |
+| 83 | Agente 10 — filetransfer/ftp-servers-extended.md | completa | arquivo criado, 9 seções template, estado ALTA |
+| 84 | Agente 10 — filetransfer/other-mechanisms.md | completa | arquivo criado, 9 seções template, estado ALTA → PARCIAL |
+| 85 | Agente 10 — tools/tools-catalog-extended.md | completa | arquivo criado, 9 seções template, estado ALTA/PARC |
+| 86 | Agente 10 — payloads/payload-architecture.md | completa | arquivo criado, 9 seções template, estado ALTA |
+| 87 | Agente 10 — payloads/payload-projects-catalog.md | completa | arquivo criado, 9 seções template, estado ALTA |
+| 88 | Agente 10 — payloads/loading-systems.md | completa | arquivo criado, 9 seções template, estado ALTA |
+| 89 | Atualização master-index.md | completa | todas as 25 novas categorias/documentos listadas |
+| 90 | Atualização knowledge/INDEX.md | completa | todas as 25 novas categorias/documentos listadas |
+| 91 | Atualização research-lab/research-index.md | completa | status final de todos os 10 agentes, descobertas, fontes |
+| 92 | Atualização research-lab/reports/dashboard.md | completa | ciclo 1 CONCLUÍDO, todos os agentes marcados, descobertas preenchidas |
+| 93 | Relatório mestre Agente 10 | completa | `research-lab/reports/agente-10-knowledge-architect.md` criado |
+| 94 | Conclusão final do ciclo 1 (Agente 10) | completa | 25 novos docs integrados, dashboard atualizado, índice atualizado, ledger atualizado |
 
 ---

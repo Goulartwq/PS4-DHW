@@ -34,14 +34,14 @@ Conforme `AGENTS.md` e `apps/PS4TempMonitor/build.sh`:
 
 | Variável | Valor exemplo | Propósito |
 |----------|---------------|-----------|
-| `OO_PS4_TOOLCHAIN` | `/home/matheus/Projetos/Ps4 Development/tools/openorbis` | Caminho para a toolchain OpenOrbis |
+| `OO_PS4_TOOLCHAIN` | `<CAMINHO_DA_TOOLCHAIN>/openorbis` | Caminho para a toolchain OpenOrbis |
 | `LD_LIBRARY_PATH` | Inclui `tools/libssl11/lib` | Para PkgTool.Core encontrar libssl 1.1 |
 
 ### 3.2 Configuração de ambiente (exemplo)
 
 ```bash
-export OO_PS4_TOOLCHAIN="/home/matheus/Projetos/Ps4 Development/tools/openorbis"
-export LD_LIBRARY_PATH="$LD_LIBRARY_PATH:/home/matheus/Projetos/Ps4 Development/tools/libssl11/lib"
+export OO_PS4_TOOLCHAIN="<CAMINHO_DA_TOOLCHAIN>/openorbis"
+export LD_LIBRARY_PATH="$LD_LIBRARY_PATH:<CAMINHO_DA_TOOLCHAIN>/libssl11/lib"
 ```
 
 ### 3.3 Requisitos do host
