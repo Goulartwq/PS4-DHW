@@ -6,6 +6,18 @@ Registro de atualizações contínuas da skill PS4-DHW. Toda nova descoberta, al
 
 ---
 
+## [2026-12-26] — Integração do PS4 Kit (pesquisa de engenharia reversa) na skill PS4-DHW
+
+- **Data:** 2026-12-26
+- **Fonte:** PS4-KIT-RESEARCH/ (ESTUDO_UNIFICADO.md, 8 documentos de componente); /run/media/matheus/200gb/Ps4 Development/NOVO_MATERIAL_E_FERRAMENTAS/ps4-kit-main/ (leitura direta de 171 arquivos)
+- **Tecnologia:** PS4, OpenOrbis, clang 21, libc++ 21, RADV, vkd3d, dlmalloc, LibOrbisPkg, GoldHEN FTP
+- **Descrição:** Integração da pesquisa do PS4 Kit na skill PS4-DHW: criação de 8 documentos seguindo o template de 9 seções (ps4-kit toolchain, dlmalloc heap allocator, ferramentas de transferência FTP, empacotamento PKG, engenharia reversa dos componentes GPU, samples kit-test/d3d9-test/mic-test). Atualização do master-index.md e CHANGELOG.md.
+- **Evidência:** PS4-DHW/knowledge/tools/ps4-kit-toolchain.md; PS4-DHW/knowledge/tools/ps4-kit-dlmalloc.md; PS4-DHW/knowledge/filetransfer/ps4-kit-ftp-tools.md; PS4-DHW/knowledge/formats/ps4-kit-pkg-packaging.md; PS4-DHW/research/ps4-kit-reverse-engineering.md; PS4-DHW/knowledge/homebrew/ps4-kit-kit-test.md; PS4-DHW/knowledge/homebrew/ps4-kit-d3d9-test.md; PS4-DHW/knowledge/homebrew/ps4-kit-mic-test.md
+- **Confiança:** CONFIRMADO (leitura direta do código-fonte); HIPÓTESE (ganho de performance do patch 0036 Mesa não medido; valores de tick/look do scheduler PS4 não verificados)
+- **Aplicabilidade:** PS4 (qualquer firmware com suporte a homebrew), host Linux x86_64, OpenOrbis toolchain
+
+---
+
 ## [2026-12-24] — Passos opcionais da FASE 2 concluídos (log de erros lido, libSceFios2.prx localizada, NIDs catalogados, workflows validados)
 
 - **Data:** 2026-12-24

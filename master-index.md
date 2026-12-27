@@ -26,6 +26,9 @@
 | OneFamily v1.2.3 | `knowledge/homebrew/onefamily.md` | Homebrew duplo (daemon C + companion C++) | CONFIRMADO |
 | PS4 Cheats Manager | `knowledge/homebrew/ps4-cheats-manager.md` | Gerenciador de trapas (PKG criptografado) | PARCIAL |
 | Apollo Save Tool | `knowledge/homebrew/apollo-save-tool.md` | Ferramenta de backup/save (PKG) | PARCIAL |
+| PS4 Kit — kit-test | `knowledge/homebrew/ps4-kit-kit-test.md` | Sample de teste do runtime (CPU, I/O, GPU) no console | CONFIRMADO |
+| PS4 Kit — d3d9-test | `knowledge/homebrew/ps4-kit-d3d9-test.md` | Sample cliente D3D9-on-Vulkan (quad texturizado, clear cíclico) | CONFIRMADO |
+| PS4 Kit — mic-test | `knowledge/homebrew/ps4-kit-mic-test.md` | Sample de teste de microfone (sceAudioInOpen, gravação WAV) | CONFIRMADO |
 
 ### libs/
 
@@ -78,6 +81,8 @@
 | orbis (Antti/orbis) | `knowledge/tools/orbis-pkg-extractor.md` | Extrator/instalador de PKG em Rust (CLI), Windows/Linux/macOS | CONFIRMADO |
 | elfldr (ps-payload-dev) | `knowledge/tools/elfldr.md` | ELF loader porta 9021 para PS4/PS5 | CONFIRMADO |
 | DirectPackageInstaller-Enhanced | `knowledge/tools/direct-package-installer-enhanced.md` | Envio de PKG via URL direta, backup de saves, screenshots | CONFIRMADO |
+| PS4 Kit Toolchain | `knowledge/tools/ps4-kit-toolchain.md` | Toolchain PS4 sem SDK oficial (clang 21, libc++ 21, -march=btver2, sysroot, libc overlay) | CONFIRMADO |
+| PS4 Kit dlmalloc | `knowledge/tools/ps4-kit-dlmalloc.md` | Heap allocator dlmalloc 2.8.6 com API mspace, substitui sceLibcMspace da Sony | CONFIRMADO |
 
 ### jailbreak/ (nova categoria)
 
@@ -111,6 +116,7 @@
 | Estrutura PFS | `knowledge/pkg/pfs-structure.md` | PlayStation File System dentro do PKG | ALTA |
 | PARAM.SFO Detalhado | `knowledge/pkg/param-sfo-detailed.md` | Magic \x00PSF, entrada 16 bytes, regras de consistência | ALTA |
 | Validadores de PKG | `knowledge/pkg/pkg-validators.md` | LibOrbisPkg, Orbis verify, ps4-pkg-validator, etc. | ALTA |
+| PS4 Kit PKG Packaging | `knowledge/formats/ps4-kit-pkg-packaging.md` | make-pkg.sh e build-pkgtool.sh (empacotamento .pkg, correções LibOrbisPkg) | CONFIRMADO |
 
 ### filetransfer/ (nova categoria)
 
@@ -119,6 +125,7 @@
 | API BGFT | `knowledge/filetransfer/bgft-api.md` | Structs e funções sceBgftService*, sub-tipos de tarefa | ALTA |
 | Servidores FTP Estendidos | `knowledge/filetransfer/ftp-servers-extended.md` | 17 ferramentas FTP (GoldHEN 2121, SimpleFTP 2122, etc.) | ALTA |
 | Outros Mecanismos | `knowledge/filetransfer/other-mechanisms.md` | SFTP, SMB, NFS, WebDAV, HTTP, USB, Extended Storage | ALTA → PARCIAL |
+| PS4 Kit FTP Tools | `knowledge/filetransfer/ps4-kit-ftp-tools.md` | upload.sh, crashlog.sh, profile.sh, diag-env.sh, klog-capture.py (FTP porta 2121, GoldHEN TCP 3232) | CONFIRMADO |
 
 ### homebrew-analisados (Fase 2 — Agentes 01-05)
 
@@ -166,6 +173,7 @@
 
 | Item | Caminho | Descrição |
 |------|---------|-----------|
+| PS4 Kit — Engenharia Reversa GPU | `research/ps4-kit-reverse-engineering.md` | RE dos componentes GPU: Vulkan WSI, D3D12, D3D9-on-Vulkan, D3DCompile, patches Mesa (37), raster setup (patch 0036) | CONFIRMADO |
 | Arquivos não identificados | `research/unresolved/` | Formatos não documentados (.sb, .xavatar, temas RAR criptografados…) |
 
 ---
@@ -179,4 +187,4 @@
 
 ---
 
-*Última atualização: 2026-12-24. 36 documentos de ferramentas homebrew indexados (incluindo 11 novos integrados nesta sessão). Mais 15 projetos homebrew analisados pelos Agentes 01-05 (Fase 2) indexados nesta categoria. Workspace não é um repositório git.*
+*Última atualização: 2026-12-26. 44 documentos de ferramentas homebrew indexados (incluindo 8 novos do PS4 Kit integrados nesta sessão). Mais 15 projetos homebrew analisados pelos Agentes 01-05 (Fase 2) indexados nesta categoria. Workspace não é um repositório git.*
