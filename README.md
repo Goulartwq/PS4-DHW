@@ -7,6 +7,7 @@ Agente especializado em desenvolvimento homebrew para PlayStation 4. Ajuda você
 
 [![Licença](https://img.shields.io/badge/license-MIT-green.svg?style=for-the-badge)](LICENSE)
 [![Console](https://img.shields.io/badge/console-PS4-black.svg?style=for-the-badge)](https://github.com/Goulartwq/PS4-DHW) 
+
 [![Firmware](https://img.shields.io/badge/firmware-todas%20as%20vers%C3%B5es-purple.svg?style=for-the-badge)](https://github.com/Goulartwq/PS4-DHW)
 [![Toolchain](https://img.shields.io/badge/toolchain-OpenOrbis-orange.svg?style=for-the-badge)](https://github.com/OpenOrbis/OpenOrbis-PS4-Toolchain)
 
