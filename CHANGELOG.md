@@ -6,6 +6,18 @@ Registro de atualizações contínuas da skill PS4-DHW. Toda nova descoberta, al
 
 ---
 
+## [2026-12-26] — README atualizado com informações úteis do PS4 Kit (GPU e DNS)
+
+- **Data:** 2026-12-26
+- **Fonte:** PS4-KIT-RESEARCH/ESTUDO_UNIFICADO.md; leitura direta de ps4-kit-main/
+- **Tecnologia:** PS4, Vulkan, Direct3D 12/9, DNS, OpenOrbis
+- **Descrição:** Adicionada seção "Pesquisa integrada — PS4 Kit" ao README.md com informações úteis para desenvolvedores: componentes GPU (Vulkan WSI, D3D12 via vkd3d, D3D9-on-Vulkan, D3DCompile, 37 patches Mesa), DNS e rede (ps4_dns.h, ps4_net.cpp, dns_test), toolchain sem SDK Sony, dlmalloc, FTP, empacotamento PKG e samples.
+- **Evidência:** PS4-DHW/README.md (seção 🔬 Pesquisa integrada — PS4 Kit)
+- **Confiança:** CONFIRMADO
+- **Aplicabilidade:** PS4 homebrew development
+
+---
+
 ## [2026-12-26] — Integração do PS4 Kit (pesquisa de engenharia reversa) na skill PS4-DHW
 
 - **Data:** 2026-12-26

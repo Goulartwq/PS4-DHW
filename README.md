@@ -39,6 +39,37 @@ Homebrew são aplicações criadas por desenvolvedores independentes para rodar 
 
 ---
 
+## 🔬 Pesquisa integrada — PS4 Kit
+
+Estudo de engenharia reversa do **PS4 Kit** (`ps4-kit-main`), toolchain homebrew para PS4 sem uso do SDK oficial da Sony. Informações úteis para desenvolvedores:
+
+### GPU (gráficos)
+| Componente | O que faz | Status |
+|------------|-----------|--------|
+| **Vulkan WSI** (`ps4_vk_wsi.cpp`) | Ponte entre Vulkan (RADV da Mesa) e o sistema de vídeo VideoOut do PS4; swapchain em memória host-visible; flip sincronizado com GPU | CONFIRMADO |
+| **Direct3D 12** (`ps4_d3d12.c`) | D3D12 via vkd3d; DXGI factory limitada a swap chains; present via blit Vulkan para imagem VideoOut | CONFIRMADO |
+| **Direct3D 9-on-Vulkan** (`ps4_d3d9.cpp`) | Camada seed D3D9 sobre Vulkan; Clear, Present, DrawPrimitiveUP (UI/2D), SetRenderState, SetTransform | CONFIRMADO (seed) |
+| **D3DCompile** (`ps4_d3dcompile.c`) | Shaders HLSL compilados no PC com `d3dcompiler_47`; bytecode cacheado no console (`<key>.dxbc`) | CONFIRMADO |
+| **Patches Mesa (37)** | Inclui patch 0036: raster setup corrigido para 8 render backends (GPU Liverpool), não 4 como Bonaire | CONFIRMADO |
+
+### DNS e rede
+| Componente | O que faz | Status |
+|------------|-----------|--------|
+| **ps4_dns.h** | API de DNS direto no PS4; resolve nomes sem depender apenas do libSceNet | CONFIRMADO |
+| **ps4_net.cpp** | libSceNet resolver + DNS direto + SMB/NFS sob `/net` via libsmb2/libnfs | CONFIRMADO |
+| **dns_test** (`tests/dns/`) | Testa DNS em PC (Linux) com servidores próprios; boa base para testar resolução antes de levar ao console | CONFIRMADO |
+
+### Outros destaques
+- **Toolchain sem SDK Sony**: clang 21 + libc++ 21, target `x86_64-pc-freebsd12-elf`, `-march=btver2` (Jaguar)
+- **dlmalloc**: substitui `sceLibcMspace` da Sony (~12.7 MiB de limite) com API mspace e blocking locks
+- **FTP**: `upload.sh` envia `.pkg` para `/data/pkg` (porta 2121, GoldHEN); `crashlog.sh` e `profile.sh` baixam logs de diagnóstico
+- **Empacotamento PKG**: `make-pkg.sh` + `build-pkgtool.sh` (3 correções do LibOrbisPkg para packages >4 GB e setores PFSC)
+- **Samples**: `kit-test` (teste runtime/GPU), `d3d9-test` (quad texturizado D3D9), `mic-test` (teste de microfone)
+
+Documentos detalhados em `knowledge/tools/`, `knowledge/filetransfer/`, `knowledge/formats/`, `knowledge/homebrew/` e `research/`.
+
+---
+
 ## 🏆 Créditos e ferramentas usadas
 
 Este projeto usa a **OpenOrbis PS4 Toolchain** para compilação de homebrews PS4:
