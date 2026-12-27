@@ -178,6 +178,14 @@
 
 ---
 
+## 🔬 Pesquisa profunda (deep-research/)
+
+| Item | Caminho | Descrição |
+|------|---------|-----------|
+| Ligação shadPS4 — Pesquisa Profunda | `deep-research/27_Ligacao_shadPS4_Pesquisa_Profunda.md` | Ligação entre o emulador shadPS4 (`research-lab/01_CODIGO_EMULADOR/`, v0.22.0) e os documentos do PS4-DHW (arquitetura, rendering, system internals, file transfer, RE do PS4 Kit) | CONFIRMADO |
+
+---
+
 ## ➕ Como navegar
 
 - Comece por `SKILL.md` se quiser entender como a skill funciona.
@@ -187,4 +195,4 @@
 
 ---
 
-*Última atualização: 2026-12-26. 44 documentos de ferramentas homebrew indexados (incluindo 8 novos do PS4 Kit integrados nesta sessão). Mais 15 projetos homebrew analisados pelos Agentes 01-05 (Fase 2) indexados nesta categoria. Workspace não é um repositório git.*
+*Última atualização: 2026-12-27. 44 documentos de ferramentas homebrew indexados (incluindo 8 novos do PS4 Kit integrados nesta sessão). Mais 15 projetos homebrew analisados pelos Agentes 01-05 (Fase 2) indexados nesta categoria. Ligação shadPS4 profunda adicionada em `deep-research/27_Ligacao_shadPS4_Pesquisa_Profunda.md`. Workspace não é um repositório git.*

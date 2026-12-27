@@ -64,6 +64,13 @@ Usado por:
 - `[[knowledge/homebrew/apollo-save-tool.md]]` (entrada)
 - Todos os 21 PKGs do GOLDHEN PACK V1 (`research/pack_doc_extracted/`)
 - PKG do teste gráfico (`apps/_control_test/`)
+- `[[knowledge/formats/ps4-kit-pkg-packaging.md]]` (empacotamento via make-pkg.sh / build-pkgtool.sh do PS4 Kit)
+
+### PS4 Kit PKG Packaging (`[[knowledge/formats/ps4-kit-pkg-packaging.md]]`)
+
+Usado por:
+- Samples do PS4 Kit (`knowledge/homebrew/ps4-kit-kit-test.md`, `ps4-kit-d3d9-test.md`, `ps4-kit-mic-test.md`) — empacotamento de homebrews em `.pkg` fake do PS4
+- Ferramentas de upload (`knowledge/filetransfer/ps4-kit-ftp-tools.md`) — envio de PKG via FTP porta 2121
 
 ### PARAM.SFO (`[[knowledge/formats/param-sfo.md]]`)
 
@@ -114,6 +121,23 @@ Usado para build de:
 
 Usado para:
 - Empacotamento `.pkg` do PS4TempMonitor (depende de `tools/libssl11/lib`)
+
+### PS4 Kit Toolchain (`[[knowledge/tools/ps4-kit-toolchain.md]]`)
+
+Usado para:
+- Build de homebrews PS4 sem SDK oficial da Sony (clang 21, libc++ 21, `-march=btver2`, sysroot, libc overlay)
+- Compilação dos samples PS4 Kit (kit-test, d3d9-test, mic-test)
+
+### PS4 Kit dlmalloc (`[[knowledge/tools/ps4-kit-dlmalloc.md]]`)
+
+Usado para:
+- Alocação de heap nos homebrews do PS4 Kit (dlmalloc 2.8.6 com API mspace, substitui sceLibcMspace da Sony)
+
+### PS4 Kit FTP Tools (`[[knowledge/filetransfer/ps4-kit-ftp-tools.md]]`)
+
+Usado para:
+- Upload de PKGs para o console via FTP (porta 2121)
+- Captura de crashlog, profile e diagnóstico de ambiente (upload.sh, crashlog.sh, profile.sh, diag-env.sh, klog-capture.py)
 
 ---
 

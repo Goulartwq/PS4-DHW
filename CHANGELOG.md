@@ -4,6 +4,19 @@ Registro de atualizações contínuas da skill PS4-DHW. Toda nova descoberta, al
 
 > Formato: cada entrada tem Data, Fonte, Tecnologia, Descrição, Evidência, Confiança e Aplicabilidade.
 
+
+---
+
+## [2026-12-27] — Ligação shadPS4 profunda e referências cruzadas PS4 Kit
+
+- **Data:** 2026-12-27
+- **Fonte:** research-lab/01_CODIGO_EMULADOR/ (shadPS4 v0.22.0); PS4-KIT-RESEARCH/ (documentos de componente); indexes/cross-references.md
+- **Tecnologia:** PS4, shadPS4, PS4 Kit, engenharia reversa
+- **Descrição:** Criado `deep-research/27_Ligacao_shadPS4_Pesquisa_Profunda.md` ligando os subsistemas do shadPS4 (core, video_core, shader_recompiler, common, imgui, input, shadnet) aos documentos do PS4-DHW (arquitetura, rendering, system internals, file transfer, RE do PS4 Kit). Adicionadas referências cruzadas do PS4 Kit em `indexes/cross-references.md` (PKG packaging, toolchain, dlmalloc, FTP tools). Atualizado `master-index.md` com nova seção deep-research/.
+- **Evidência:** PS4-DHW/deep-research/27_Ligacao_shadPS4_Pesquisa_Profunda.md; PS4-DHW/indexes/cross-references.md; PS4-DHW/master-index.md
+- **Confiança:** CONFIRMADO
+- **Aplicabilidade:** PS4 homebrew development, engenharia reversa, emulação
+
 ---
 
 ## [2026-12-26] — Crédito do repositório ps4-kit adicionado ao README
