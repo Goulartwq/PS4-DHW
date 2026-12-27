@@ -77,7 +77,10 @@ Este projeto usa a **OpenOrbis PS4 Toolchain** para compilação de homebrews PS
 - **OpenOrbis PS4 Toolchain** — https://github.com/OpenOrbis/OpenOrbis-PS4-Toolchain
   - Compilador (clang), linkador (lld), create-fself, create-gp4 e outras ferramentas essenciais para gerar executáveis PS4.
 
-Crédito aos desenvolvedores do OpenOrbis por disponibilizar essa toolchain para a comunidade de homebrew PS4.
+- **ps4-kit** — https://github.com/iHaiDeeZ/ps4-kit/tree/main/
+  - Toolchain homebrew para PS4 sem uso do SDK oficial da Sony; inclui runtime (dlmalloc, stdio, rede/arquivos, diagnóstico), GPU (Vulkan WSI, D3D12 via vkd3d, D3D9-on-Vulkan, D3DCompile), scripts (empacotamento, upload, diagnóstico), samples (kit-test, d3d9-test, mic-test) e testes (dns, guard, heap, signals).
+
+Crédito aos desenvolvedores do OpenOrbis e ao projeto ps4-kit (ShiroKlein / iHaiDeeZ) por disponibilizar essas ferramentas para a comunidade de homebrew PS4.
 
 ---
 

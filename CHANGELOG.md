@@ -6,6 +6,18 @@ Registro de atualizações contínuas da skill PS4-DHW. Toda nova descoberta, al
 
 ---
 
+## [2026-12-26] — Crédito do repositório ps4-kit adicionado ao README
+
+- **Data:** 2026-12-26
+- **Fonte:** https://github.com/iHaiDeeZ/ps4-kit/tree/main/
+- **Tecnologia:** PS4, ps4-kit
+- **Descrição:** Adicionado crédito do repositório GitHub do ps4-kit na seção "Créditos e ferramentas usadas" do README.md, abaixo do OpenOrbis PS4 Toolchain, com descrição dos componentes do kit (runtime, GPU, scripts, samples, testes).
+- **Evidência:** PS4-DHW/README.md (seção 🏆 Créditos e ferramentas usadas)
+- **Confiança:** CONFIRMADO
+- **Aplicabilidade:** PS4 homebrew development
+
+---
+
 ## [2026-12-26] — README atualizado com informações úteis do PS4 Kit (GPU e DNS)
 
 - **Data:** 2026-12-26
